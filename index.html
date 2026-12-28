@@ -1,13 +1,49 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My site</title>
+  <title>I’m sorry</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #cfe3ff;
+      color: #27306b;
+      font-family: "Comic Sans MS", "Chalkboard SE", "Comic Neue", cursive;
+      text-align: center;
+    }
+    main { width: min(90%, 520px); padding: 32px 0; }
+    h1 { font-size: 2.2rem; margin: 8px 0; }
+    p { font-size: 1.2rem; line-height: 1.6; }
+    .box {
+      display: block;
+      margin-top: 28px;
+      padding: 36px 20px;
+      background: #fff;
+      border: 3px solid #27306b;
+      border-radius: 16px;
+      box-shadow: 8px 8px 0 #ff8fb1;
+      color: #27306b;
+      font-size: 1.25rem;
+      text-decoration: none;
+    }
+    .box:hover, .box:focus-visible { background: #fff0f5; }
+    .play { display: block; font-size: 44px; color: #ff5c8a; }
+  </style>
 </head>
-<body style="max-width:700px; margin:auto; padding:20px; font-family:sans-serif">
-  <h1>Hello</h1>
-  <p>Write your text here.</p>
-  <img src="photo.jpg" alt="My photo" style="max-width:100%">
+<body>
+  <main>
+    <h1>I’m really sorry</h1>
+    <p>Below will be my explanation</p>
+
+    <a class="box" href="https://www.youtube.com/watch?v=fRh_vgS2dFE" target="_blank" rel="noopener">
+      <span class="play">▶</span>
+      Press here, Justin will help me explain
+    </a>
+  </main>
 </body>
 </html>
